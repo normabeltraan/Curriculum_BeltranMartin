@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Questrial&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --bg-color: #D9E1F1;
+    --header-bg: #192338;
+    --text-color: #192338;
+    --footer-bg: #31487a;
+    --nav-bg: #8fb3e2;
+    --nav-links: #31487a;
+
+    --class-admin:#B5BBAF;
+    --class-arqui:#A59E8C;
+    --class-disenio:#C6C5B1;
+    --class-solucion:#708086;
+    --class-requisitos:#868174;
+    --class-aplicaciones:#D7CEB2;
+    --class-metodos:#66635B;
+
+}
+
+body, h1, h2, h3, p, ul {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
