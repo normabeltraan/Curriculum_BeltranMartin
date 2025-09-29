@@ -10,7 +10,7 @@ header {
     font-family: "Raleway", sans-serif;
     text-align: center;
     background-color: var(--header-bg);
-    color: #8fb3e2;
+    color: var(--header-color);
     padding: 30px;   
 }
 
@@ -18,13 +18,31 @@ header img {
     border-radius: 50%;
     margin-top: 10px;
     margin-bottom: 10px;
-    width: 200px;
-    height: 200px;
+    width: 150px;
+    height: 150px;
     object-fit: cover;
+    border: 15px groove var(--border);
+    position: absolute;
+    left: 300px; 
+    top: -10px; 
+}
+
+header h1{
+    position: relative;
+}
+
+header h1::after {
+    content: "";
+    display: inline-block;
+    width: 30px;  
+    height: 30px;
+    margin-left: 10px;
+    background-image: url('../imgs/star.png');
+    background-size: cover;
 }
 
 header a{
-    color: gray;
+    color: gray;    
 }
 
 nav{
@@ -55,6 +73,20 @@ main h2{
     margin-bottom: 10px;
 }
 
+#biografia p::first-line{
+    color: var(--highlight);
+    font-weight: bold;
+}
+
+#biografia {
+    background-color: var(--bg-biografia);
+    text-align: center;
+}
+
+#biografia p{
+    color: white;
+}
+
 p{
   line-height: 1.5;
 }
@@ -62,14 +94,31 @@ p{
 #experiencia-laboral span{
     font-style: italic;
     font-weight: 500;
-    color: var(--highlight);
 }
 
 li{
     margin-top: 20px;
 }
 
+::marker {
+  color: var(--highlight);
+  font-size: 30px;
+}
+
+::selection {
+  color: var(--text-color);
+  background: var(--highlight);
+}
+
+a:hover {
+  color: var(--nav-hover);
+}
+
 /*Estilos para tabla*/
+
+#tabla{
+    margin: auto;
+}
 
 table{
     margin-top: 30px;
@@ -78,14 +127,18 @@ table{
     height: 600px;
 }
 
+table, th, td {
+    border: 3px solid var(--border);
+}
+
 table thead{
-    background-color: #8fb3e2;
+    background-color: var(--highlight);
 }
 
 table span{
     font-style: italic;
     font-size: small;
-    color: #1E2E4F;
+    color: var(--table-span);
 }
 
 .admin{
@@ -121,7 +174,6 @@ footer{
     background-color: var(--nav-bg);
     padding: 10px;
 }
-
 
 
 

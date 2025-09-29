@@ -4,10 +4,19 @@
 :root{
     --bg-color: #D9E1F1;
     --header-bg: #192338;
+    --header-color: #8fb3e2;
+
+    --border:#31487a;
+
     --text-color: #192338;
     --footer-bg: #31487a;
     --nav-bg: #8fb3e2;
     --nav-links: #31487a;
+    --nav-hover: #F7F0c6;
+    --highlight: #8fb3e2;
+    --bg-biografia: #31487a;
+
+    --table-span: #1E2E4F;
 
     --class-admin:#B5BBAF;
     --class-arqui:#A59E8C;
